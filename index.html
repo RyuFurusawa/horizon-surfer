@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon Surfer サポート</title>
+<meta name="description" content="Horizon Surfer の使い方。速さに合わせて時間を伸び縮みさせる iPhone のカメラアプリです。">
+<link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/horizon-surfer/">
+<link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/horizon-surfer/en/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="lang" aria-label="言語">
+  <a href="index.html" aria-current="page" lang="ja">日本語</a>
+  <span aria-hidden="true">/</span>
+  <a href="en/index.html" lang="en">English</a>
+</nav>
+
+<header>
+  <div class="brand">
+    <img src="icon.png" alt="Horizon Surfer のアイコン" width="68" height="68">
+    <div>
+      <h1>Horizon Surfer</h1>
+      <p class="tagline">速さに合わせて、時間を伸び縮みさせるカメラ</p>
+    </div>
+  </div>
+</header>
+
+<p>
+  速く動くものほど、時間はゆっくり進む。相対性理論が教える<strong>「時間の遅れ」</strong>を、手の中のカメラで体験するアプリです。
+</p>
+<p>
+  Horizon Surfer は撮影のあいだ、iPhone がどれだけ速く動いているかを、ジャイロ（iPhone の回転を測るセンサー）と映像の動きから測り続けます。速く動いたところはスローに、ゆっくりのところは早送りにして、仕上がりでは景色がいつも同じ速さで流れていくように組み直します。
+</p>
+<p>
+  その場でくるっと回る。歩いて、振り返る。走る。スケートボードで滑る。速さの違う時間が、ひとつながりのなめらかな時間に変わります。
+</p>
+
+<p>
+  <span class="pill">App Store 公開準備中</span>
+  <span class="pill">iPhone・iOS 17 以降</span>
+</p>
+
+<nav class="toc" aria-label="目次">
+  <ol>
+    <li><a href="#shoot">撮り方</a></li>
+    <li><a href="#rate">PLAY RATE</a></li>
+    <li><a href="#result">仕上がりの画面</a></li>
+    <li><a href="#settings">設定</a></li>
+    <li><a href="#tips">うまく撮るコツ</a></li>
+    <li><a href="#faq">よくある質問</a></li>
+    <li><a href="#requirements">動作環境</a></li>
+    <li><a href="#contact">お問い合わせ</a></li>
+  </ol>
+</nav>
+
+<h2 id="shoot">1. 撮り方</h2>
+
+<ol class="steps">
+  <li><p>アプリを開くと、カメラの映像が画面いっぱいに出ます。</p></li>
+  <li><p><strong>録画ボタンを押しているあいだ</strong>録画します。<strong>音量ボタン</strong>や<strong>カメラコントロール</strong>を押し続けても撮れます。1 回の撮影は最長 60 秒です。</p></li>
+  <li><p>指を離すと、すぐに仕上がりがくり返し再生されます。</p></li>
+  <li><p>「保存」で写真ライブラリに保存します。左上の ✕ で撮り直します。</p></li>
+</ol>
+
+<p>
+  撮り直したあとも、次に撮るまでは、撮影の画面の左下の小さな画像から、直前の仕上がりを開き直せます。撮影の画面の右上の <strong>i</strong> から、アプリの中でもこの説明を読めます。
+</p>
+
+<div class="note">
+  <p>
+    撮影は 1080p・240fps（対応する機種）で行います。速く動いてスローになったところも、なめらかに再生できます。</p>
+</div>
+
+<h2 id="rate">2. PLAY RATE</h2>
+
+<p>
+  PLAY RATE は、<strong>仕上がりでの再生の速さ</strong>です。撮ったときと同じ速さが 1.00 です。
+</p>
+
+<div class="rates">
+  <div><strong>0.50</strong><span>2 倍のスロー（速く動いたところ）</span></div>
+  <div><strong>1.00</strong><span>撮ったときと同じ速さ</span></div>
+  <div class="fast"><strong>2.00</strong><span>2 倍の早送り（ゆっくり・止まっていたところ）</span></div>
+</div>
+
+<p>
+  撮影中は、録画ボタンの上に今の PLAY RATE と、<strong>直近 6 秒の流れ</strong>を線で表示します。点線が 1.00 で、線が上にあるほど速く、下にあるほどスローです。自分の動きが時間にどう変わるかを、撮りながら確かめられます。
+</p>
+<p>
+  撮影中の表示は目安です。仕上がりでは、映像の動きも加えて細かく計算し直すので、少し違う値になることがあります。
+</p>
+
+<h2 id="result">3. 仕上がりの画面</h2>
+
+<ul>
+  <li>仕上がりの映像が、画面いっぱいにくり返し再生されます。</li>
+  <li>下の曲線は、撮影の時刻ごとの PLAY RATE です（上ほど速く、下ほどスロー、中央の線が 1.00）。<strong>曲線をなぞると</strong>、その場所へ再生位置が動きます。</li>
+  <li>真ん中のボタンで一時停止と再生、右上のボタンで音のオン・オフ。</li>
+  <li>左下のボタンから設定を開いて値を変えると、その場で組み直します。</li>
+  <li>「保存」で、今の設定の仕上がりを写真ライブラリに保存します。</li>
+</ul>
+
+<h2 id="settings">4. 設定</h2>
+
+<p>撮影の画面と仕上がりの画面の、右下（仕上がりでは左下）のボタンから開きます。</p>
+
+<table>
+  <tr><th>設定</th><th>内容</th></tr>
+  <tr><td>速さ</td><td>速さをどこから測るか。<br>「両方」：ジャイロ（向きの変化）と映像の動き（前へ進んだときの広がりなど）を合わせる。ふだんはこれ。<br>「画面」：映像の動きだけ。<br>「回転」：その場で回る速さだけ。</td></tr>
+  <tr><td>画面1枚 / 1周</td><td>仕上がりで、景色が画面の幅 1 枚ぶん流れるのにかける秒数（「回転」では 1 周にかける秒数）。長くするほど、全体がスローになります。</td></tr>
+  <tr><td>前進</td><td>前へ進む動きの重み。上げると、歩く・走るところがよりゆっくりになります。</td></tr>
+  <tr><td>均一さ</td><td>100% で、いつも同じ速さに見えるよう強く揃えます。下げると、元の動きの緩急を残します。はじめは 65%。</td></tr>
+  <tr><td>早送り</td><td>止まっているところを、最大で何倍まで早送りにするか（しない・2 倍・4 倍・8 倍）。</td></tr>
+  <tr><td>ブレ補正</td><td>ジャイロで手ぶれを打ち消します（オフ・普通・強）。「強」はより大きな揺れまで消しますが、画面が少し拡大されます。</td></tr>
+  <tr><td>30fps / 60fps</td><td>仕上がりのフレームレート。</td></tr>
+  <tr><td>音</td><td>「音程も伸ばす」：テープを遅く回したように、スローでは低く、早送りでは高く。<br>「音程そのまま」：音の高さを保って伸び縮みさせる。<br>「なし」：音を入れない。</td></tr>
+</table>
+
+<h2 id="tips">5. うまく撮るコツ</h2>
+
+<ul>
+  <li><strong>回る：</strong>肘を体につけて、体ごとその場で回ると、なめらかな仕上がりになります。速さを変えながら回っても、仕上がりでは一定の速さで回ったように見えます。</li>
+  <li><strong>歩く・走る：</strong>前へ進む動きは、画面の外側ほど速く流れる「広がり」として測ります。歩いているところをもっとゆっくりにしたいときは「前進」を上げます。</li>
+  <li><strong>明るいところで：</strong>暗いと映像の動きを測りにくくなります。</li>
+  <li><strong>スローの限界：</strong>仕上がり 30fps では PLAY RATE 0.125（8 倍のスロー）、60fps では 0.25 より遅くなると、同じコマが続いて少しカクつきます。</li>
+</ul>
+
+<div class="note warn">
+  <p>
+    <strong>まわりに気をつけてください。</strong>歩きながら・走りながら・スケートボードに乗りながら撮るときは、足もとや人、車に十分注意してください。</p>
+</div>
+
+<h2 id="faq">6. よくある質問</h2>
+
+<h3>アプリを開いている間、音量ボタンで音量が変わらない</h3>
+<p>
+  このアプリは、音量ボタンを録画のボタンとして使うためです。ほかのアプリでは、ふつうの音量ボタンに戻ります。
+</p>
+
+<h3>保存した動画が、撮ったときより長い（短い）</h3>
+<p>
+  速く動いたところはスローに、ゆっくりのところは早送りにするので、仕上がりの長さは撮影の長さと変わります。全体の長さは、設定の「画面1枚 / 1周」で変えられます。
+</p>
+
+<h3>前に撮った動画を開きたい</h3>
+<p>
+  アプリが残すのは、いちばん新しい撮影だけです。次に撮ると、前の撮影は消えます。残したい仕上がりは「保存」で写真ライブラリに保存してください。
+</p>
+
+<h3>マイクの使用を許可しなかった</h3>
+<p>
+  音なしで撮影できます。あとから音を入れたいときは、iPhone の設定アプリで Horizon Surfer を開き、「マイク」をオンにしてください。
+</p>
+
+<h2 id="requirements">7. 動作環境</h2>
+<ul>
+  <li>iPhone、iOS 17 以降</li>
+  <li>1080p・240fps で撮れる機種で、スローがいちばんなめらかになります。撮れない機種では、その機種で出せるいちばん高いフレームレートで撮ります。</li>
+  <li>App Store 公開準備中です</li>
+</ul>
+
+<h2 id="contact">8. お問い合わせ</h2>
+<p>
+  不具合のご報告・ご要望は、下記までお願いします。iPhone の機種と iOS のバージョン、再現の手順を添えていただけると助かります。
+</p>
+<ul>
+  <li>GitHub：<a href="https://github.com/RyuFurusawa/horizon-surfer/issues">github.com/RyuFurusawa/horizon-surfer/issues</a></li>
+</ul>
+<p>データの扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<footer>
+  <p><a href="index.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="en/index.html" lang="en">English</a></p>
+  <p>Horizon Surfer ・ 古澤龍</p>
+</footer>
+</div>
+</body>
+</html>
