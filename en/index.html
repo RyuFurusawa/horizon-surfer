@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Horizon Surfer Support</title>
-<meta name="description" content="How to use Horizon Surfer, an iPhone camera that stretches and compresses time with your speed.">
+<meta name="description" content="How to use Horizon Surfer, an iPhone camera that shifts time from place to place inside the live image.">
 <link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/horizon-surfer/">
 <link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/horizon-surfer/en/">
 <link rel="icon" href="../icon.png">
@@ -24,19 +24,16 @@
     <img src="../icon.png" alt="Horizon Surfer icon" width="68" height="68">
     <div>
       <h1>Horizon Surfer</h1>
-      <p class="tagline">A camera where time stretches with your speed</p>
+      <p class="tagline">Time bends where things move</p>
     </div>
   </div>
 </header>
 
 <p>
-  Where you move fast, time slows down. Where you move slowly, it speeds up. Horizon Surfer is a camera for <strong>video where the scenery always flows past at the same pace</strong>.
+  A camera that <strong>shifts time from place to place inside the live image</strong>. Where things move fast, the clock runs slowly and you see a moment ago. Where things are still, you see now. Many different moments mix in a single frame.
 </p>
 <p>
-  While you record, Horizon Surfer keeps measuring how fast your iPhone is moving, using the gyroscope (the sensor that measures how the iPhone rotates) and the motion in the image, and rebuilds the video with a playback speed that changes moment by moment.
-</p>
-<p>
-  Spin around where you stand. Walk, then turn back. Run. Ride a skateboard. Time at many different speeds becomes one smooth stretch of time.
+  The app began with a question: what would an iPhone see if you dropped it into a black hole? Its name comes from the event horizon, and from the horizon you see while surfing.
 </p>
 
 <p>
@@ -45,11 +42,25 @@
   <span class="pill">iPhone, iOS 17.2 or later</span>
 </p>
 
+<div class="shots">
+  <figure>
+    <img src="../shots/surface.jpg" width="600" height="1304" loading="lazy" alt="A hill across the sea melting into a shape like a bridge">
+    <figcaption>Builds up, Surface</figcaption>
+  </figure>
+  <figure>
+    <img src="../shots/swirl.jpg" width="600" height="1304" loading="lazy" alt="Waves swirling">
+    <figcaption>Moving waves swirl</figcaption>
+  </figure>
+  <figure>
+    <img src="../shots/hslit.jpg" width="600" height="1304" loading="lazy" alt="Time shifted line by line, so the hill and waves stream sideways. A time map is at the top right">
+    <figcaption>Horizontal slits, with the time map</figcaption>
+  </figure>
+</div>
+
 <nav class="toc" aria-label="Contents">
   <ol>
-    <li><a href="#shoot">How to shoot</a></li>
-    <li><a href="#rate">PLAY RATE</a></li>
-    <li><a href="#result">The result screen</a></li>
+    <li><a href="#start">How to use it</a></li>
+    <li><a href="#modes">How time shifts</a></li>
     <li><a href="#settings">Settings</a></li>
     <li><a href="#tips">Tips</a></li>
     <li><a href="#faq">FAQ</a></li>
@@ -58,161 +69,92 @@
   </ol>
 </nav>
 
-<h2 id="shoot">1. How to shoot</h2>
-
+<h2 id="start">1. How to use it</h2>
 <ol class="steps">
-  <li><p>Open the app. The camera view fills the screen.</p></li>
-  <li><p>Press a <strong>volume button</strong> or <strong>Camera Control</strong> to start recording. <strong>If you keep holding, it stops when you let go</strong>; <strong>if you press briefly, it stops when you press again</strong>. There is no record button on the screen. Each recording can be up to 60 seconds.</p></li>
-  <li><p>When recording stops, the result starts playing on a loop right away.</p></li>
-  <li><p>Tap “Save” to save it to your photo library, or ✕ at the top left to go back to the camera.</p></li>
+  <li><p>Open the app and the camera image fills the screen. Point it at something that moves: waves, trees, people, your own hand. Turning or moving the iPhone shifts time too.</p></li>
+  <li><p>When the motion stops, that area returns to the present.</p></li>
+  <li><p>Press a <strong>volume button</strong> or <strong>Camera Control</strong> to record what you see. <strong>Hold it</strong> to record until you let go, or <strong>press briefly</strong> to record until you press again. There is no record button on the screen.</p></li>
+  <li><p>Recordings are saved to your photo library. Tap the small picture at the bottom left to watch or share the last one.</p></li>
 </ol>
 
-<p>
-  While you watch a result, press a volume button or Camera Control to start the next recording right away. Back on the camera screen, you can still reopen the previous result from the small image at the bottom left, until you record the next one.
-</p>
-<p>
-  When your pan reverses direction, the app plays a sound, stops recording and uses the video up to the turning point (you can turn this off in the settings).
-</p>
-<p>
-  Switch lenses with “0.5×” and “1×” at the bottom of the screen. 0.5× is the ultra wide lens. The <strong>i</strong> button at the top right of the camera screen shows this guide inside the app.
-</p>
-
-<div class="note">
-  <p>Recording uses 1080p at 240 fps (on supported models), so even the slowed-down moments play back smoothly. For walking and running, you can choose “Steady” in the camera screen’s settings: it records at 120 fps with the iPhone’s strongest stabilization.</p>
-</div>
+<h2 id="modes">2. How time shifts</h2>
+<p>Open the settings with the button at the bottom right.</p>
+<table>
+  <tr><th>Mode</th><th>What you see</th></tr>
+  <tr><td>Builds up</td><td>The faster an area moves, the slower its clock runs, and the delay builds up. When the motion settles, it fast-forwards back to the present.</td></tr>
+  <tr><td>By speed</td><td>The faster an area moves, the further into the past it shows. It returns to the present as soon as the motion stops.</td></tr>
+  <tr><td>Motion trail</td><td>Areas that moved show the present, and still areas show the past.</td></tr>
+</table>
+<p>Below that, choose the unit: <strong>Surface</strong> shifts time pixel by pixel, <strong>Vertical slits</strong> by each vertical line, and <strong>Horizontal slits</strong> by each horizontal line.</p>
 
 <div class="shots">
   <figure>
-    <img src="../shots/camera.jpg" width="600" height="1304" loading="lazy" alt="Camera screen before recording. There is no record button; 0.5× and 1× are at the bottom">
-    <figcaption>Before recording: press a hardware button to start</figcaption>
+    <img src="../shots/vslit.jpg" width="600" height="1304" loading="lazy" alt="Time shifted by vertical line; the edge of the hill appears many times over">
+    <figcaption>Vertical slits</figcaption>
   </figure>
   <figure>
-    <img src="../shots/maple.jpg" width="600" height="1304" loading="lazy" alt="Recording screen. Riding a skateboard along a street toward a red maple tree. PLAY RATE is 0.29">
-    <figcaption>Recording: riding a skateboard along a street</figcaption>
+    <img src="../shots/trail.jpg" width="600" height="1304" loading="lazy" alt="The slope of a hill stretched into waves">
+    <figcaption>Motion trail</figcaption>
   </figure>
   <figure>
-    <img src="../shots/shadow.jpg" width="600" height="1304" loading="lazy" alt="Recording screen. A street with the shadow of a fence on it. PLAY RATE is 0.13">
-    <figcaption>Recording: the faster you move, the lower the PLAY RATE</figcaption>
+    <img src="../shots/settings-en.jpg" width="600" height="1304" loading="lazy" alt="The settings sheet, with the image still moving above it">
+    <figcaption>The image keeps moving while settings are open</figcaption>
   </figure>
 </div>
 
-<p>The screenshots show the app in Japanese.</p>
-
-<h2 id="rate">2. PLAY RATE</h2>
-
-<p>PLAY RATE is the <strong>playback speed in the finished video</strong>. 1.00 is the speed at which you recorded.</p>
-
-<div class="rates">
-  <div><strong>0.50</strong><span>2x slow motion (where you moved fast)</span></div>
-  <div><strong>1.00</strong><span>Same speed as recorded</span></div>
-  <div class="fast"><strong>2.00</strong><span>2x fast forward (where you moved slowly or stopped)</span></div>
-</div>
-
-<p>
-  While recording, the current PLAY RATE and a line of <strong>the last 6 seconds</strong> appear at the bottom of the screen. The dotted line is 1.00; the higher the line, the faster, and the lower, the slower. You can see how your movement turns into time as you shoot.
-</p>
-<p>
-  The value shown while recording is a guide. The finished video is calculated again in more detail, including the motion in the image, so the values may differ slightly.
-</p>
-
-<h2 id="result">3. The result screen</h2>
-
-<ul>
-  <li>The finished video plays on a loop, filling the screen.</li>
-  <li>The curve at the bottom shows PLAY RATE over the recording (higher is faster, lower is slower, the center line is 1.00). <strong>Drag along the curve</strong> to move the playback position.</li>
-  <li>The center button pauses and plays; the top-right button turns sound on and off.</li>
-  <li>Open settings from the bottom-left button; changes are applied right away.</li>
-  <li>“Save” saves the result, with the current settings, to your photo library.</li>
-</ul>
-
-<div class="shots">
-  <figure>
-    <img src="../shots/result-maple.jpg" width="600" height="1304" loading="lazy" alt="Result screen. Moving along a street toward a red maple tree. PLAY RATE is 0.31">
-    <figcaption>Result: 8.6 seconds recorded, 24.9 seconds played</figcaption>
-  </figure>
-  <figure>
-    <img src="../shots/result-pole.jpg" width="600" height="1304" loading="lazy" alt="Result screen. Passing right beside a utility pole. PLAY RATE is 0.30">
-    <figcaption>Result: passing a utility pole</figcaption>
-  </figure>
-</div>
-
-<h2 id="settings">4. Settings</h2>
-
-<p>Open them from the button at the bottom right of the camera screen (bottom left on the result screen). “Slow motion / Steady”, “Stop when the pan reverses” and “Sensor values” are in the camera screen’s settings.</p>
-
+<h2 id="settings">3. Settings</h2>
+<p>Tap the <strong>i</strong> next to an item to read its explanation in the app.</p>
 <table>
   <tr><th>Setting</th><th>What it does</th></tr>
-  <tr><td>Slow motion<br>Steady</td><td>How the video is captured.<br>“Slow motion”: records at 240 fps. Stabilization is applied afterwards.<br>“Steady”: records at 120 fps with the iPhone’s strongest stabilization. For walking, running and skateboarding.</td></tr>
-  <tr><td>Speed</td><td>Where speed is measured from.<br>“Both”: gyroscope (change of direction) and image motion (such as the spreading flow when you move forward). The usual choice.<br>“Screen”: image motion only.<br>“Rotation”: only how fast you turn in place.<br>“GPS”: for fast travel such as trains and cars. Forward speed comes from GPS (when you are slow or GPS is unavailable, it works like “Both”). Needs location access.</td></tr>
-  <tr><td>Slowest</td><td>The PLAY RATE of the moment you moved fastest (0.5, 0.25, 0.2, 0.125 or 0.1). At 0.25, the fastest moment becomes 4x slow motion and everything else plays faster than that. Default 0.25.</td></tr>
-  <tr><td>Forward</td><td>The weight of forward motion. Raise it to make walking and running slower.</td></tr>
-  <tr><td>Evenness</td><td>At 100%, speed is equalized strongly so it always looks the same. Lower values keep more of the original rhythm. Default 65%.</td></tr>
-  <tr><td>Speed-up</td><td>The maximum speed-up for moments when you are still (off, or 2x to 32x). At 16x and 32x, slight hand movement counts as standing still. Default 4x.</td></tr>
-  <tr><td>Stabilize</td><td>Cancels hand shake using the gyroscope (Off, On, Strong). “Strong” removes larger shakes but zooms the picture in a little.</td></tr>
-  <tr><td>Extra</td><td>For video recorded with “Steady”: measures the shake that remains from the image motion and cancels it further.</td></tr>
-  <tr><td>30fps / 60fps</td><td>Frame rate of the finished video.</td></tr>
-  <tr><td>Sound</td><td>“Stretch pitch”: like a tape played slower — lower when slow, higher when fast.<br>“Keep pitch”: stretches the sound while keeping its pitch.<br>“None”: no sound.</td></tr>
-  <tr><td>Stop when the pan reverses</td><td>When your pan reverses direction, the app plays a sound, stops recording and uses the video up to the turning point. Turn this off when you walk and look around. On by default.</td></tr>
-  <tr><td>Sensor values</td><td>Shows GPS speed, how fast the iPhone is rotating and acceleration without gravity at the top left of the camera screen.</td></tr>
+  <tr><td>Light speed</td><td>The speed at which time starts to lag strongly. The smaller it is, the less movement it takes to slow time.</td></tr>
+  <tr><td>Max delay, Depth</td><td>How many seconds ago the most delayed areas show.</td></tr>
+  <tr><td>Trail</td><td>In Motion trail, how long the trail lasts.</td></tr>
+  <tr><td>Near</td><td>How many seconds ago the newest areas show. Raise it to shift the whole image into the past.</td></tr>
+  <tr><td>Back to now</td><td>Brings the whole image back to the present.</td></tr>
+  <tr><td>Back, Front</td><td>The camera to use.</td></tr>
+  <tr><td>Record sound</td><td>Adds sound to recordings.</td></tr>
+  <tr><td>Time map</td><td>Shows how time is shifted as a small black-and-white picture at the top right. Tap it to swap it with the main view.</td></tr>
+  <tr><td>More settings</td><td>Smoothing, how areas return to now, motion sources (image, rotation, acceleration), the length and quality of the video buffer, and sensor values.</td></tr>
 </table>
 
-<div class="shots">
-  <figure>
-    <img src="../shots/settings.jpg" width="600" height="1304" loading="lazy" alt="The result settings, open over the lower half of the screen while the video keeps playing">
-    <figcaption>The video keeps playing while settings are open</figcaption>
-  </figure>
-</div>
-
-<h2 id="tips">5. Tips</h2>
-
+<h2 id="tips">4. Tips</h2>
 <ul>
-  <li><strong>Spinning:</strong> keep your elbows against your body and turn your whole body. Even if your speed changes, the result looks like a steady turn.</li>
-  <li><strong>Walking and running:</strong> forward motion is measured as the scenery spreading outward, faster at the edges. Raise “Forward” to slow down the walking parts more.</li>
-  <li><strong>Light:</strong> in the dark, image motion is harder to measure.</li>
-  <li><strong>Train and car windows:</strong> set “Speed” to “GPS”. Forward speed comes from GPS, so the flow of the scenery stays steady.</li>
-  <li><strong>Slow-motion limit:</strong> when recorded at 240 fps, below PLAY RATE 0.125 (8x slow) for a 30 fps result, or 0.25 for 60 fps, frames repeat and motion looks a little choppy. With “Steady” (120 fps) the limits are twice those values (0.25 and 0.5).</li>
+  <li><strong>Move slowly sideways:</strong> point at a landscape and move the iPhone slowly to the side, and shapes melt and stretch.</li>
+  <li><strong>Hold still:</strong> keep the iPhone still and time shifts only where people or waves move.</li>
+  <li><strong>Shoot in bright places:</strong> image motion is hard to measure in the dark.</li>
 </ul>
-
 <div class="note warn">
-  <p><strong>Watch your surroundings.</strong> When recording while walking, running or skateboarding, pay close attention to the ground, people and traffic.</p>
+  <p><strong>Watch your surroundings.</strong> The screen shows a moment ago. When you walk, look around you and not at the screen.</p>
 </div>
 
-<h2 id="faq">6. FAQ</h2>
-
-<h3>The volume buttons don’t change the volume in the app</h3>
-<p>The app uses the volume buttons as record buttons. To change the playback volume of a result, use Control Center. They work as normal volume buttons in other apps.</p>
-
-<h3>Recording stopped by itself</h3>
-<p>When your pan reverses direction, the app plays a sound and stops recording. If you shoot in a way that goes back and forth, such as walking and looking around, turn off “Stop when the pan reverses” in the camera screen’s settings. Recording also stops at the 60-second limit.</p>
-
-<h3>The saved video is longer (or shorter) than what I recorded</h3>
-<p>Fast moments become slow motion and slow moments are sped up, so the length changes. The overall length changes with “Slowest” and “Speed-up”.</p>
-
-<h3>I want to open an older recording</h3>
-<p>The app keeps only the latest recording; once the next recording succeeds, the previous one is deleted. Save the results you want to keep to your photo library.</p>
-
+<h2 id="faq">5. FAQ</h2>
+<h3>The volume buttons don’t change the volume while the app is open</h3>
+<p>The app uses them to record. They work normally again in other apps.</p>
+<h3>The app says the buffer was made smaller</h3>
+<p>To shift time, the app holds the last several seconds of video in memory. If memory runs low, it lowers the length or quality by itself and continues. Closing other apps helps.</p>
+<h3>My iPhone gets warm</h3>
+<p>The camera and image processing run continuously, so it warms up over time. Lowering “Frames per second” under “More settings” makes the app lighter.</p>
+<h3>I didn’t allow saving to Photos</h3>
+<p>Open the small picture at the bottom left and use Share to save the recording. To save automatically from then on, open Horizon Surfer in the Settings app and allow adding to Photos.</p>
 <h3>I didn’t allow the microphone</h3>
-<p>You can still record without sound. To add sound later, open the Settings app, find Horizon Surfer and turn on Microphone.</p>
+<p>You can record without sound. To add sound later, open Horizon Surfer in the Settings app and turn on Microphone.</p>
 
-<h3>I didn’t allow location access</h3>
-<p>You can record as usual. Only the “GPS” speed source and the GPS speed readout on the camera screen are unavailable. Location is used only to measure your travel speed; your location is never recorded.</p>
-
-<h2 id="requirements">7. Price and requirements</h2>
+<h2 id="requirements">6. Price and requirements</h2>
 <ul>
   <li>Free, with no ads and no in-app purchases.</li>
-  <li>The app is in English and Japanese, following your iPhone’s language.</li>
-  <li>iPhone with iOS 17.2 or later</li>
-  <li>Slow motion is smoothest on models that can record 1080p at 240 fps. Other models record at the highest frame rate they support.</li>
+  <li>English and Japanese, following the language of your iPhone.</li>
+  <li>iPhone, iOS 17.2 or later</li>
   <li>Coming to the App Store</li>
 </ul>
 
-<h2 id="contact">8. Contact</h2>
-<p>Please send bug reports and requests below. Your iPhone model, iOS version and the steps to reproduce help a lot.</p>
+<h2 id="contact">7. Contact</h2>
+<p>Please send bug reports and requests to the addresses below. It helps to include your iPhone model, iOS version and the steps to reproduce the problem.</p>
 <ul>
   <li>GitHub: <a href="https://github.com/RyuFurusawa/horizon-surfer/issues">github.com/RyuFurusawa/horizon-surfer/issues</a></li>
   <li>Email: <a href="mailto:ryu.furusawa@gmail.com">ryu.furusawa@gmail.com</a></li>
 </ul>
-<p>For how data is handled, see the <a href="privacy.html">privacy policy</a>.</p>
+<p>For how data is handled, see the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>The camera that evens out the speed of recorded video is now a separate app, <a href="https://ryufurusawa.github.io/phantom-surfer/en/">Phantom Surfer</a>.</p>
 
 <footer>
   <p><a href="index.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="../index.html" lang="ja">日本語</a></p>
