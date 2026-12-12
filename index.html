@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Horizon Surfer サポート</title>
-<meta name="description" content="Horizon Surfer の使い方。速さに合わせて時間を伸び縮みさせる iPhone のカメラアプリです。">
+<meta name="description" content="Horizon Surfer の使い方。カメラの映像を、その場で場所ごとに時間をずらして見る iPhone アプリです。">
 <link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/horizon-surfer/">
 <link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/horizon-surfer/en/">
 <link rel="icon" href="icon.png">
@@ -24,19 +24,16 @@
     <img src="icon.png" alt="Horizon Surfer のアイコン" width="68" height="68">
     <div>
       <h1>Horizon Surfer</h1>
-      <p class="tagline">速さに合わせて、時間を伸び縮みさせるカメラ</p>
+      <p class="tagline">動いた所だけ、時間がずれるカメラ</p>
     </div>
   </div>
 </header>
 
 <p>
-  速く動いたところはスローに、ゆっくりのところは早送りに。<strong>景色がいつも同じ速さで流れていく動画</strong>を撮るカメラです。
+  カメラの映像を、<strong>その場で、場所ごとに時間をずらして見る</strong>カメラです。速く動いた所は時計がゆっくり進み、少し前の景色を映します。止まっている所は今のまま。ひとつの画面の中に、いくつもの時刻が混ざり合います。
 </p>
 <p>
-  Horizon Surfer は撮影のあいだ、iPhone がどれだけ速く動いているかを、ジャイロ（iPhone の回転を測るセンサー）と映像の動きから測り続け、仕上がりの再生の速さを細かく変えて組み直します。
-</p>
-<p>
-  その場でくるっと回る。歩いて、振り返る。走る。スケートボードで滑る。速さの違う時間が、ひとつながりのなめらかな時間に変わります。
+  「ブラックホールに iPhone を落としたら、何が映るだろう」という問いから生まれました。名前は、事象の地平線（event horizon）と、サーフィンの水平線から。
 </p>
 
 <p>
@@ -45,190 +42,120 @@
   <span class="pill">iPhone・iOS 17.2 以降</span>
 </p>
 
+<div class="shots">
+  <figure>
+    <img src="shots/surface.jpg" width="600" height="1304" loading="lazy" alt="海の向こうの丘が、橋のようにつながって溶けている">
+    <figcaption>だんだん遅れる・サーフェス</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/swirl.jpg" width="600" height="1304" loading="lazy" alt="波が渦を巻いている">
+    <figcaption>動いた波が渦を巻く</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/hslit.jpg" width="600" height="1304" loading="lazy" alt="横の線ごとに時間がずれ、丘と波が横へ流れている。右上に時間マップ">
+    <figcaption>横スリットと、右上の時間マップ</figcaption>
+  </figure>
+</div>
+
 <nav class="toc" aria-label="目次">
   <ol>
-    <li><a href="#shoot">撮り方</a></li>
-    <li><a href="#rate">PLAY RATE</a></li>
-    <li><a href="#result">仕上がりの画面</a></li>
+    <li><a href="#start">使い方</a></li>
+    <li><a href="#modes">時間のずれ方</a></li>
     <li><a href="#settings">設定</a></li>
-    <li><a href="#tips">うまく撮るコツ</a></li>
+    <li><a href="#tips">きれいに見えるコツ</a></li>
     <li><a href="#faq">よくある質問</a></li>
     <li><a href="#requirements">料金と動作環境</a></li>
     <li><a href="#contact">お問い合わせ</a></li>
   </ol>
 </nav>
 
-<h2 id="shoot">1. 撮り方</h2>
-
+<h2 id="start">1. 使い方</h2>
 <ol class="steps">
-  <li><p>アプリを開くと、カメラの映像が画面いっぱいに出ます。</p></li>
-  <li><p><strong>音量ボタン</strong>か<strong>カメラコントロール</strong>を押すと、録画が始まります。<strong>押し続けていれば離したとき</strong>に、<strong>短く押しただけなら、もう一度押したとき</strong>に止まります。画面に録画のボタンはありません。1 回の撮影は最長 60 秒です。</p></li>
-  <li><p>録画が止まると、すぐに仕上がりがくり返し再生されます。</p></li>
-  <li><p>「保存」で写真ライブラリに保存します。左上の ✕ で撮影に戻ります。</p></li>
+  <li><p>アプリを開くと、カメラの映像が画面いっぱいに出ます。波、木、人、自分の手など、動くものに向けてください。iPhone を回したり動かしたりしても、時間がずれます。</p></li>
+  <li><p>動きが止まると、その場所は今へ戻っていきます。</p></li>
+  <li><p><strong>音量ボタン</strong>か<strong>カメラコントロール</strong>を押すと、見えている映像の録画が始まります。<strong>押し続けていれば離したとき</strong>に、<strong>短く押しただけなら、もう一度押したとき</strong>に止まります。画面に録画のボタンはありません。</p></li>
+  <li><p>録画は写真ライブラリに保存されます。左下の小さな画像から、直前の録画を見る・共有することができます。</p></li>
 </ol>
 
-<p>
-  仕上がりを見ているときに音量ボタンやカメラコントロールを押すと、すぐに次の録画が始まります。撮影に戻ったあとも、次に撮るまでは、撮影の画面の左下の小さな画像から、直前の仕上がりを開き直せます。
-</p>
-<p>
-  パンの向きが逆になると、音を鳴らして録画を止め、折り返した所までを仕上がりにします（設定で切れます）。
-</p>
-<p>
-  画面の下の「0.5×」「1×」で、レンズを切り替えます。0.5× は超広角です。撮影の画面の右上の <strong>i</strong> から、アプリの中でもこの説明を読めます。
-</p>
-
-<div class="note">
-  <p>
-    撮影は 1080p・240fps（対応する機種）で行います。速く動いてスローになったところも、なめらかに再生できます。歩く・走るときは、撮影の画面の設定で、iPhone の強い手ぶれ補正をかけながら 120fps で撮る「補正優先」も選べます。</p>
-</div>
-
-<div class="shots">
-  <figure>
-    <img src="shots/camera.jpg" width="600" height="1304" loading="lazy" alt="撮影の前の画面。録画ボタンはなく、下に 0.5× と 1× の切り替えがある">
-    <figcaption>撮影の前：本体のボタンを押すと録画が始まる</figcaption>
-  </figure>
-  <figure>
-    <img src="shots/maple.jpg" width="600" height="1304" loading="lazy" alt="撮影中の画面。スケートボードで、紅葉の木のある道を進んでいる。PLAY RATE は 0.29">
-    <figcaption>撮影中：スケートボードで道を進む</figcaption>
-  </figure>
-  <figure>
-    <img src="shots/shadow.jpg" width="600" height="1304" loading="lazy" alt="撮影中の画面。路面に柵の影が落ちた道を進んでいる。PLAY RATE は 0.13">
-    <figcaption>撮影中：速いほど PLAY RATE が下がり、スローになる</figcaption>
-  </figure>
-</div>
-
-<h2 id="rate">2. PLAY RATE</h2>
-
-<p>
-  PLAY RATE は、<strong>仕上がりでの再生の速さ</strong>です。撮ったときと同じ速さが 1.00 です。
-</p>
-
-<div class="rates">
-  <div><strong>0.50</strong><span>2 倍のスロー（速く動いたところ）</span></div>
-  <div><strong>1.00</strong><span>撮ったときと同じ速さ</span></div>
-  <div class="fast"><strong>2.00</strong><span>2 倍の早送り（ゆっくり・止まっていたところ）</span></div>
-</div>
-
-<p>
-  撮影中は、画面の下に今の PLAY RATE と、<strong>直近 6 秒の流れ</strong>を線で表示します。点線が 1.00 で、線が上にあるほど速く、下にあるほどスローです。自分の動きが時間にどう変わるかを、撮りながら確かめられます。
-</p>
-<p>
-  撮影中の表示は目安です。仕上がりでは、映像の動きも加えて細かく計算し直すので、少し違う値になることがあります。
-</p>
-
-<h2 id="result">3. 仕上がりの画面</h2>
-
-<ul>
-  <li>仕上がりの映像が、画面いっぱいにくり返し再生されます。</li>
-  <li>下の曲線は、撮影の時刻ごとの PLAY RATE です（上ほど速く、下ほどスロー、中央の線が 1.00）。<strong>曲線をなぞると</strong>、その場所へ再生位置が動きます。</li>
-  <li>真ん中のボタンで一時停止と再生、右上のボタンで音のオン・オフ。</li>
-  <li>左下のボタンから設定を開いて値を変えると、その場で組み直します。</li>
-  <li>「保存」で、今の設定の仕上がりを写真ライブラリに保存します。</li>
-</ul>
-
-<div class="shots">
-  <figure>
-    <img src="shots/result-maple.jpg" width="600" height="1304" loading="lazy" alt="仕上がりの画面。紅葉の木のある道を進む動画。PLAY RATE は 0.31">
-    <figcaption>仕上がり：8.6 秒の撮影が 24.9 秒に</figcaption>
-  </figure>
-  <figure>
-    <img src="shots/result-pole.jpg" width="600" height="1304" loading="lazy" alt="仕上がりの画面。電柱のすぐ横を通り過ぎるところ。PLAY RATE は 0.30">
-    <figcaption>仕上がり：電柱の横を通り過ぎる</figcaption>
-  </figure>
-</div>
-
-<h2 id="settings">4. 設定</h2>
-
-<p>撮影の画面と仕上がりの画面の、右下（仕上がりでは左下）のボタンから開きます。「スロー優先 / 補正優先」「向きが逆になったら止める」「センサーの値」は、撮影の画面の設定にあります。</p>
-
+<h2 id="modes">2. 時間のずれ方</h2>
+<p>右下のボタンから設定を開いて選びます。</p>
 <table>
-  <tr><th>設定</th><th>内容</th></tr>
-  <tr><td>スロー優先<br>補正優先</td><td>撮り方を選びます。<br>「スロー優先」：240fps で撮ります。ブレ補正は撮ったあとにかけます。<br>「補正優先」：iPhone の強い手ぶれ補正をかけながら 120fps で撮ります。歩く・走る・スケートボード向き。</td></tr>
-  <tr><td>速さ</td><td>速さをどこから測るか。<br>「両方」：ジャイロ（向きの変化）と映像の動き（前へ進んだときの広がりなど）を合わせる。ふだんはこれ。<br>「画面」：映像の動きだけ。<br>「回転」：その場で回る速さだけ。<br>「GPS」：電車や車のように速く移動するとき用。進む速さを GPS から取ります（遅いときや測れないときは「両方」と同じ）。位置情報の許可が要ります。</td></tr>
-  <tr><td>スロー</td><td>いちばん速く動いた所の PLAY RATE（0.5・0.25・0.2・0.125・0.1）。0.25 なら、いちばん速い所が 4 倍のスローになり、ほかの所はそれより速く再生します。はじめは 0.25。</td></tr>
-  <tr><td>前進</td><td>前へ進む動きの重み。上げると、歩く・走るところがよりゆっくりになります。</td></tr>
-  <tr><td>均一さ</td><td>100% で、いつも同じ速さに見えるよう強く揃えます。下げると、元の動きの緩急を残します。はじめは 65%。</td></tr>
-  <tr><td>早送り</td><td>止まっているところを、最大で何倍まで早送りにするか（しない・2 倍〜32 倍）。16 倍・32 倍では、手の微かな揺れを止まっているとみなします。はじめは 4 倍。</td></tr>
-  <tr><td>ブレ補正</td><td>ジャイロで手ぶれを打ち消します（オフ・普通・強）。「強」はより大きな揺れまで消しますが、画面が少し拡大されます。</td></tr>
-  <tr><td>追加の補正</td><td>「補正優先」で撮った映像に残った揺れを、映像の動きから測って、さらに打ち消します。</td></tr>
-  <tr><td>30fps / 60fps</td><td>仕上がりのフレームレート。</td></tr>
-  <tr><td>音</td><td>「音程も伸ばす」：テープを遅く回したように、スローでは低く、早送りでは高く。<br>「音程そのまま」：音の高さを保って伸び縮みさせる。<br>「なし」：音を入れない。</td></tr>
-  <tr><td>向きが逆になったら止める</td><td>パンの向きが逆になると、音を鳴らして録画を止め、折り返した所までを仕上がりにします。歩きながら見回して撮るときは、オフにしてください。はじめはオン。</td></tr>
-  <tr><td>センサーの値</td><td>GPS の速さ、本体の回転の速さ、重力を除いた加速度を、撮影の画面の左上に出します。</td></tr>
+  <tr><th>ずれ方</th><th>見え方</th></tr>
+  <tr><td>だんだん遅れる</td><td>速く動いた所ほど時計がゆっくり進み、遅れが溜まっていきます。動きが収まると、早送りで今へ戻ります。</td></tr>
+  <tr><td>速さのぶん昔</td><td>速く動いた所ほど、そのぶん昔を映します。動きが止まると、すぐ今へ戻ります。</td></tr>
+  <tr><td>動きの残像</td><td>動いた所は今を、動かなかった所は昔を映します。</td></tr>
 </table>
+<p>その下で、時間をずらす単位を選べます。<strong>サーフェス</strong>は画素ごと、<strong>縦スリット</strong>は縦の線 1 本ごと、<strong>横スリット</strong>は横の線 1 本ごとに時間がずれます。</p>
 
 <div class="shots">
   <figure>
-    <img src="shots/settings.jpg" width="600" height="1304" loading="lazy" alt="仕上がりの設定を開いた画面。上半分で映像が動き続けている">
+    <img src="shots/vslit.jpg" width="600" height="1304" loading="lazy" alt="縦の線ごとに時間がずれ、丘の端が何重にも見える">
+    <figcaption>縦スリット</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/trail.jpg" width="600" height="1304" loading="lazy" alt="丘の稜線と斜面が、何重にもずれて重なっている">
+    <figcaption>動きの残像</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/settings.jpg" width="600" height="1304" loading="lazy" alt="設定を開いた画面。上半分で映像が動き続けている">
     <figcaption>設定を開いても、映像は動き続ける</figcaption>
   </figure>
 </div>
 
-<h2 id="tips">5. うまく撮るコツ</h2>
+<h2 id="settings">3. 設定</h2>
+<p>項目の名前の横の <strong>i</strong> を押すと、アプリの中でも説明が開きます。</p>
+<table>
+  <tr><th>設定</th><th>内容</th></tr>
+  <tr><td>光速</td><td>時間が大きく遅れはじめる速さ。小さくするほど、少しの動きで時間が遅くなります。</td></tr>
+  <tr><td>遅れの上限・深さ</td><td>いちばん遅れた所が、何秒前を映すか。</td></tr>
+  <tr><td>履歴秒数</td><td>「動きの残像」で、残像が尾を引く長さ。</td></tr>
+  <tr><td>手前</td><td>いちばん新しい所が、何秒前を映すか。上げると、全体がそのぶん昔へずれます。</td></tr>
+  <tr><td>今に戻す</td><td>溜まった遅れを、全体で今へ戻します。</td></tr>
+  <tr><td>背面・前面</td><td>使うカメラ。映像の画面の左下のボタンでも切り替えられます。</td></tr>
+  <tr><td>超広角・広角・望遠</td><td>背面のレンズ。付いているものだけが出ます。アプリを開くと、広角から始まります。</td></tr>
+  <tr><td>音も録る</td><td>録画に音を付けます。</td></tr>
+  <tr><td>時間マップ</td><td>どこがどれだけずれているかを、小さな白黒の絵で右上に出します（はじめは出しません）。タップすると、大きい画面と入れ替わります。</td></tr>
+  <tr><td>くわしい設定</td><td>なめらかさ、今への戻り方、動きのもと（映像・回転・加速度の効き方）、ためる映像の長さと画質、センサーの値の表示。</td></tr>
+</table>
 
+<h2 id="tips">4. きれいに見えるコツ</h2>
 <ul>
-  <li><strong>回る：</strong>肘を体につけて、体ごとその場で回ると、なめらかな仕上がりになります。速さを変えながら回っても、仕上がりでは一定の速さで回ったように見えます。</li>
-  <li><strong>歩く・走る：</strong>前へ進む動きは、画面の外側ほど速く流れる「広がり」として測ります。歩いているところをもっとゆっくりにしたいときは「前進」を上げます。</li>
-  <li><strong>明るいところで：</strong>暗いと映像の動きを測りにくくなります。</li>
-  <li><strong>電車や車の窓：</strong>「速さ」を「GPS」にすると、進む速さを GPS から取るので、景色の流れが安定します。</li>
-  <li><strong>スローの限界：</strong>240fps で撮ったとき、仕上がり 30fps では PLAY RATE 0.125（8 倍のスロー）、60fps では 0.25 より遅くなると、同じコマが続いて少しカクつきます。「補正優先」（120fps）では、その 2 倍の値（0.25・0.5）が境です。</li>
+  <li><strong>ゆっくり横へ動かす：</strong>風景に向けて iPhone をゆっくり横へ動かすと、形が大きく溶けたり伸びたりします。</li>
+  <li><strong>iPhone を止める：</strong>動かさずに構えると、動いている人や波の所だけ時間がずれます。</li>
+  <li><strong>明るいところで：</strong>暗いと、映像の動きを測りにくくなります。</li>
 </ul>
-
 <div class="note warn">
-  <p>
-    <strong>まわりに気をつけてください。</strong>歩きながら・走りながら・スケートボードに乗りながら撮るときは、足もとや人、車に十分注意してください。</p>
+  <p><strong>まわりに気をつけてください。</strong>画面には少し前の景色が映っています。歩きながら使うときは、画面ではなく、まわりを見てください。</p>
 </div>
 
-<h2 id="faq">6. よくある質問</h2>
-
+<h2 id="faq">5. よくある質問</h2>
 <h3>アプリを開いている間、音量ボタンで音量が変わらない</h3>
-<p>
-  このアプリは、音量ボタンを録画のボタンとして使うためです。仕上がりの音量は、コントロールセンターで変えられます。ほかのアプリでは、ふつうの音量ボタンに戻ります。
-</p>
-
-<h3>録画が勝手に止まった</h3>
-<p>
-  パンの向きが逆になると、音を鳴らして録画を止めます。歩きながら見回すなど、向きを行き来する撮り方のときは、撮影の画面の設定で「向きが逆になったら止める」をオフにしてください。最長の 60 秒でも止まります。
-</p>
-
-<h3>保存した動画が、撮ったときより長い（短い）</h3>
-<p>
-  速く動いたところはスローに、ゆっくりのところは早送りにするので、仕上がりの長さは撮影の長さと変わります。全体の長さは、設定の「スロー」と「早送り」で変わります。
-</p>
-
-<h3>前に撮った動画を開きたい</h3>
-<p>
-  アプリが残すのは、いちばん新しい撮影だけです。次の録画がうまくいくと、前の撮影は消えます。残したい仕上がりは「保存」で写真ライブラリに保存してください。
-</p>
-
+<p>このアプリは、音量ボタンを録画のボタンとして使うためです。ほかのアプリでは、ふつうの音量ボタンに戻ります。</p>
+<h3>「ためる映像を小さくしました」と出る</h3>
+<p>時間をずらすために、直近の映像を iPhone のメモリにためています。メモリが足りなくなりそうなときは、ためる長さや画質を自動で下げて続けます。ほかのアプリを閉じると、出にくくなります。</p>
+<h3>iPhone が熱くなる</h3>
+<p>カメラと画像の計算を続けて動かすので、長く使うと温かくなります。「くわしい設定」で「1 秒のコマ数」を下げると、軽くなります。</p>
+<h3>写真への保存を許可しなかった</h3>
+<p>左下の小さな画像を開き、「共有」から保存できます。次からそのまま保存するには、iPhone の設定アプリで Horizon Surfer を開き、写真への追加を許可してください。</p>
 <h3>マイクの使用を許可しなかった</h3>
-<p>
-  音なしで撮影できます。あとから音を入れたいときは、iPhone の設定アプリで Horizon Surfer を開き、「マイク」をオンにしてください。
-</p>
+<p>音なしで録画できます。あとから音を入れたいときは、iPhone の設定アプリで Horizon Surfer を開き、「マイク」をオンにしてください。</p>
 
-<h3>位置情報の使用を許可しなかった</h3>
-<p>
-  そのまま撮影できます。使えないのは、速さの「GPS」と、撮影の画面の GPS の速さの表示だけです。位置情報は移動の速さを測るためだけに使い、場所は記録しません。
-</p>
-
-<h2 id="requirements">7. 料金と動作環境</h2>
+<h2 id="requirements">6. 料金と動作環境</h2>
 <ul>
   <li>無料です。広告も App 内課金もありません。</li>
   <li>画面の言葉は日本語と英語です。iPhone の言語に合わせて切り替わります。</li>
   <li>iPhone、iOS 17.2 以降</li>
-  <li>1080p・240fps で撮れる機種で、スローがいちばんなめらかになります。撮れない機種では、その機種で出せるいちばん高いフレームレートで撮ります。</li>
   <li>App Store 公開準備中です</li>
 </ul>
 
-<h2 id="contact">8. お問い合わせ</h2>
-<p>
-  不具合のご報告・ご要望は、下記までお願いします。iPhone の機種と iOS のバージョン、再現の手順を添えていただけると助かります。
-</p>
+<h2 id="contact">7. お問い合わせ</h2>
+<p>不具合のご報告・ご要望は、下記までお願いします。iPhone の機種と iOS のバージョン、再現の手順を添えていただけると助かります。</p>
 <ul>
   <li>GitHub：<a href="https://github.com/RyuFurusawa/horizon-surfer/issues">github.com/RyuFurusawa/horizon-surfer/issues</a></li>
   <li>メール：<a href="mailto:ryu.furusawa@gmail.com">ryu.furusawa@gmail.com</a></li>
 </ul>
 <p>データの扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p>撮った動画の速さをそろえるカメラは、<a href="https://ryufurusawa.github.io/phantom-surfer/">Phantom Surfer</a> という別のアプリになりました。</p>
 
 <footer>
   <p><a href="index.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="en/index.html" lang="en">English</a></p>
