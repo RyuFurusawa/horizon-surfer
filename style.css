@@ -40,7 +40,8 @@ nav.toc li { margin: 4px 0; }
 table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; display: block; overflow-x: auto; }
 th, td { border: 1px solid var(--line); padding: 8px 11px; text-align: left; vertical-align: top; }
 th { background: var(--soft); font-weight: 600; white-space: nowrap; }
-td:first-child { min-width: 8.5em; }
+td:first-child { white-space: nowrap; }
+@media (max-width: 600px) { td:first-child { white-space: normal; min-width: 8.5em; } }
 .note { border-left: 3px solid var(--key); background: var(--soft);
   padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 20px 0; }
 .note p { margin: 0; }
