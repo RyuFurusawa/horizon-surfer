@@ -1,6 +1,6 @@
 # Horizon Surfer — support site
 
-iPhone アプリ Horizon Surfer のサポートとプライバシーポリシー（日本語・英語）。GitHub Pages で公開。
+iPhone・iPad アプリ Horizon Surfer のサポートとプライバシーポリシー（日本語・英語）。GitHub Pages で公開。
 
 - https://ryufurusawa.github.io/horizon-surfer/
 - https://ryufurusawa.github.io/horizon-surfer/privacy.html
