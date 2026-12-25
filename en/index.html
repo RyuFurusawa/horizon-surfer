@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Horizon Surfer Support</title>
-<meta name="description" content="How to use Horizon Surfer, an iPhone camera that shifts time from place to place inside the live image.">
+<meta name="description" content="How to use Horizon Surfer, an iPhone and iPad camera that shifts time from place to place inside the live image.">
 <link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/horizon-surfer/">
 <link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/horizon-surfer/en/">
 <link rel="icon" href="../icon.png">
@@ -36,28 +36,30 @@
 <p>
   <a class="pill" href="https://apps.apple.com/app/id6841453094">Get it on the App Store</a>
   <span class="pill">Free</span>
-  <span class="pill">iPhone, iOS 17.2 or later</span>
+  <span class="pill">iPhone and iPad, iOS / iPadOS 17.2 or later</span>
 </p>
 
 <div class="shots">
   <figure>
-    <img src="../shots/surface.jpg" width="600" height="1304" loading="lazy" alt="A hill across the sea melting into a shape like a bridge">
-    <figcaption>Builds up, Surface</figcaption>
+    <img src="../shots/picture.jpg" width="600" height="1303" loading="lazy" alt="The waterline of a beach at evening, curving widely as the screen turns">
+    <figcaption>Turning the screen winds the time surface into a swirl</figcaption>
   </figure>
   <figure>
-    <img src="../shots/swirl.jpg" width="600" height="1304" loading="lazy" alt="Waves swirling">
-    <figcaption>Moving waves swirl</figcaption>
+    <img src="../shots/en/controls.jpg" width="600" height="1303" loading="lazy" alt="The camera screen, with four tiles and a row of buttons at the bottom">
+    <figcaption>The camera screen. The tiles at the bottom set how time shifts</figcaption>
   </figure>
   <figure>
-    <img src="../shots/hslit.jpg" width="600" height="1304" loading="lazy" alt="Time shifted line by line, so the hill and waves stream sideways. A time map is at the top right">
-    <figcaption>Horizontal slits, with the time map</figcaption>
+    <img src="../shots/en/3dmap.jpg" width="600" height="1303" loading="lazy" alt="The 3D map in full screen: a rippled slice with blue and yellow arrows on black">
+    <figcaption>The 3D map. Turn it to see the slice on screen now</figcaption>
   </figure>
 </div>
 
 <nav class="toc" aria-label="Contents">
   <ol>
     <li><a href="#start">How to use it</a></li>
+    <li><a href="#buttons">Buttons on the screen</a></li>
     <li><a href="#modes">How time shifts</a></li>
+    <li><a href="#windows">Small windows and the 3D map</a></li>
     <li><a href="#settings">Settings</a></li>
     <li><a href="#tips">Tips</a></li>
     <li><a href="#faq">FAQ</a></li>
@@ -66,87 +68,170 @@
   </ol>
 </nav>
 
+<p>This page describes version 1.8.</p>
+
 <h2 id="start">1. How to use it</h2>
 <ol class="steps">
-  <li><p>Open the app and the camera image fills the screen. Point it at something that moves: waves, trees, people, your own hand. Turning or moving the iPhone shifts time too.</p></li>
-  <li><p>When the motion stops, that area returns to the present.</p></li>
-  <li><p>Press a <strong>volume button</strong> or <strong>Camera Control</strong> to record what you see. <strong>Hold it</strong> to record until you let go, or <strong>press briefly</strong> to record until you press again. There is no record button on the screen.</p></li>
-  <li><p>Recordings are saved to your photo library. Tap the small picture at the bottom left to watch or share the last one.</p></li>
+  <li><p>Open the app and the camera image fills the screen. Point it at something that moves: waves, trees, people, your own hand. Turning or moving the device shifts time too.</p></li>
+  <li><p>When the motion stops, that area returns to the present. Tap <strong>Back to now</strong> to bring the whole image back smoothly.</p></li>
+  <li><p>Tap the white <strong>REC</strong> button, or press the <strong>volume-up button</strong>, to record what you see. To stop, tap the stop button in the same place or the recording time, or press the volume-up button again.</p></li>
+  <li><p>Recordings are saved to your photo library. Tap the small picture next to the settings button to watch or share the last one.</p></li>
 </ol>
 
-<h2 id="modes">2. How time shifts</h2>
-<p>Open the settings with the button at the bottom right.</p>
+<h2 id="buttons">2. Buttons on the screen</h2>
+<p>On iPhone the buttons are in a row at the bottom. On iPad they are in a column on the right edge.</p>
 <table>
-  <tr><th>Mode</th><th>What you see</th></tr>
-  <tr><td>Builds up</td><td>The faster an area moves, the slower its clock runs, and the delay builds up. When the motion settles, it fast-forwards back to the present.</td></tr>
-  <tr><td>By speed</td><td>The faster an area moves, the further into the past it shows. It returns to the present as soon as the motion stops.</td></tr>
-  <tr><td>Motion trail</td><td>Areas that moved show the present, and still areas show the past.</td></tr>
+  <tr><th>Button</th><th>What it does</th></tr>
+  <tr><td>Wide/Tall (Aspect on iPad)</td><td>Switches between portrait and landscape (16:9) on iPhone, and between the shape of the screen and 16:9 on iPad.</td></tr>
+  <tr><td>Front/Back</td><td>Switches the camera.</td></tr>
+  <tr><td>Steady</td><td>Chooses stabilization and Keep level. The button turns white while either is in use.</td></tr>
+  <tr><td>REC</td><td>Starts recording. It becomes a stop button while recording.</td></tr>
+  <tr><td>Back to now</td><td>Smoothly brings the shifted time back to the present. It works while recording, too.</td></tr>
+  <tr><td>Settings</td><td>Opens the settings, organized into six tabs.</td></tr>
+  <tr><td>SLOW</td><td>While you hold it, the whole image flows in slow motion. Let go and it fast-forwards back to now. It is on the right edge on iPhone and the left edge on iPad. On iPhones with Camera Control, hold Camera Control instead.</td></tr>
+  <tr><td>Top right button</td><td>Chooses what to show on the screen, such as the small windows.</td></tr>
 </table>
-<p>Below that, choose the unit: <strong>Surface</strong> shifts time pixel by pixel, <strong>Vertical slits</strong> by each vertical line, and <strong>Horizontal slits</strong> by each horizontal line.</p>
+<p>Tap an empty spot and the buttons go away, leaving only the picture. Tap again to bring them back.</p>
 
-<div class="shots">
+<div class="shots two">
   <figure>
-    <img src="../shots/vslit.jpg" width="600" height="1304" loading="lazy" alt="Time shifted by vertical line; the edge of the hill appears many times over">
-    <figcaption>Vertical slits</figcaption>
+    <img src="../shots/en/ipad-controls.jpg" width="900" height="1200" loading="lazy" alt="The camera screen on iPad, with a column of buttons on the right and four tiles at the bottom">
+    <figcaption>The camera screen on iPad, with the buttons on the right edge</figcaption>
   </figure>
   <figure>
-    <img src="../shots/trail.jpg" width="600" height="1304" loading="lazy" alt="The ridge and slope of a hill, shifted and layered many times">
-    <figcaption>Motion trail</figcaption>
-  </figure>
-  <figure>
-    <img src="../shots/settings-en.jpg" width="600" height="1304" loading="lazy" alt="The settings sheet, with the image still moving above it">
-    <figcaption>The image keeps moving while settings are open</figcaption>
+    <img src="../shots/en/ipad-settings.jpg" width="900" height="1200" loading="lazy" alt="Settings open on the right side of the iPad screen while the picture keeps moving on the left">
+    <figcaption>Settings on iPad open beside the picture</figcaption>
   </figure>
 </div>
 
-<h2 id="settings">3. Settings</h2>
-<p>Tap the <strong>i</strong> next to an item to read its explanation in the app.</p>
+<h2 id="modes">3. How time shifts</h2>
+<p>Use the four tiles at the bottom of the screen. Tap a tile to open its slider or choices; they close by themselves when left alone.</p>
 <table>
-  <tr><th>Setting</th><th>What it does</th></tr>
-  <tr><td>Light speed</td><td>The speed at which time starts to lag strongly. The smaller it is, the less movement it takes to slow time.</td></tr>
-  <tr><td>Max delay, Depth</td><td>How many seconds ago the most delayed areas show.</td></tr>
-  <tr><td>Trail</td><td>In Motion trail, how long the trail lasts.</td></tr>
-  <tr><td>Near</td><td>How many seconds ago the newest areas show. Raise it to shift the whole image into the past.</td></tr>
-  <tr><td>Back to now</td><td>Brings the whole image back to the present.</td></tr>
-  <tr><td>Back, Front</td><td>The camera to use. The button at the bottom left of the camera screen switches it too.</td></tr>
-  <tr><td>Ultra Wide, Wide, Telephoto</td><td>The back lens. Only the lenses your iPhone has are listed. The app starts with Wide.</td></tr>
-  <tr><td>Record sound</td><td>Adds sound to recordings.</td></tr>
-  <tr><td>Time map</td><td>Shows how time is shifted as a small black-and-white picture at the top right (off at first). Tap it to swap it with the main view.</td></tr>
-  <tr><td>More settings</td><td>Smoothing, how areas return to now, motion sources (image, rotation, acceleration), the length and quality of the video buffer, and sensor values.</td></tr>
+  <tr><th>Tile</th><th>What it does</th></tr>
+  <tr><td>Unit</td><td>The area that shifts together. <strong>Surface</strong> shifts time pixel by pixel, <strong>Vertical slits</strong> by each vertical line, and <strong>Horizontal slits</strong> by each horizontal line. With <strong>None</strong>, motion in the picture does not shift time.</td></tr>
+  <tr><td>Motion → Delay</td><td>How much motion in the picture shifts time. On the plus side, moving parts become the past; on the minus side, still parts become the past. <strong>Auto</strong> keeps adjusting the strength to the motion in view. You choose the direction.</td></tr>
+  <tr><td>Delay depth</td><td>How many seconds ago the most delayed areas show.</td></tr>
+  <tr><td>Motion build-up</td><td>Toward <strong>Builds up</strong>, delay grows while things move, then fast-forwards back to now when they stop. Toward <strong>Instant</strong>, only the current motion counts.</td></tr>
+</table>
+<p>In the Time tab of the settings, you can save up to three combinations as your own presets. Tap an empty slot to save, tap a saved one to recall it, and touch and hold it to rename, overwrite or delete it.</p>
+
+<h3>Shifting time by moving the device</h3>
+<p>Turn these on in the Swing tab of the settings, and moving the device shifts time too.</p>
+<table>
+  <tr><th>Movement</th><th>How time shifts</th></tr>
+  <tr><td>Swing sideways</td><td>Time shifts by each vertical line. The side you swing toward is now, and the opposite side is the past.</td></tr>
+  <tr><td>Tilt up or down</td><td>Time shifts the same way, by each horizontal line.</td></tr>
+  <tr><td>Turn the screen</td><td>The time surface warps, in one of three shapes. <strong>Wave</strong> bends unevenly from place to place, <strong>Wrinkle</strong> creases diagonally like twisted paper, and <strong>Swirl</strong> keeps the center at now while the outside falls into the past.</td></tr>
 </table>
 
-<h2 id="tips">4. Tips</h2>
+<div class="shots">
+  <figure>
+    <img src="../shots/en/trail.jpg" width="600" height="1303" loading="lazy" alt="A beach at evening, with traces of earlier waves left on the sand">
+    <figcaption>Motion → Delay on the minus side: still parts become the past</figcaption>
+  </figure>
+  <figure>
+    <img src="../shots/en/sensors.jpg" width="600" height="1303" loading="lazy" alt="Tables of sensor values and of the forces shifting time, over the picture">
+    <figcaption>Sensor values and forces</figcaption>
+  </figure>
+  <figure>
+    <img src="../shots/en/settings.jpg" width="600" height="1303" loading="lazy" alt="Settings open on iPhone, with the picture still moving above">
+    <figcaption>The picture keeps moving while settings are open</figcaption>
+  </figure>
+</div>
+
+<h2 id="windows">4. Small windows and the 3D map</h2>
+<p>The button at the top right shows or hides these. Tap a small window to get its close and size buttons.</p>
+<table>
+  <tr><th>Display</th><th>What it shows</th></tr>
+  <tr><td>Live camera</td><td>The camera image before time is shifted.</td></tr>
+  <tr><td>Time map</td><td>How much each place is shifted, as a black-and-white picture.</td></tr>
+  <tr><td>3D map</td><td>The held video as a box of width, height and time. The surface inside is the slice you are seeing now. Turn it with your finger, or make it full screen. Arrows show which way time is moving: blue toward the past, yellow toward now. The colors of the threads show which force is shifting time.</td></tr>
+  <tr><td>Sensors</td><td>How the device is turning and accelerating, and the size of the delay.</td></tr>
+  <tr><td>Forces</td><td>The forces shifting time, as a bar for each kind.</td></tr>
+  <tr><td>Main controls</td><td>The four tiles at the bottom.</td></tr>
+</table>
+
+<h2 id="settings">5. Settings</h2>
+<p>Tap the <strong>i</strong> next to an item to read its explanation in the app. Only the most useful items are listed here.</p>
+<h3>Time</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Min speed</td><td>The slowest speed the picture plays at while time is shifting. Even at its lowest it is 0.2×, so it never stops.</td></tr>
+  <tr><td>Stickiness</td><td>Raise it and the time shift holds together with its surroundings and changes slowly and smoothly. Reactions get slower in return.</td></tr>
+  <tr><td>Detail, Threshold</td><td>How small a thing, and how slow a motion, the app picks up in the picture.</td></tr>
+  <tr><td>Return</td><td>About how long an area takes to catch up with now after its motion settles.</td></tr>
+</table>
+<h3>Swing</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Swing strength</td><td>How strongly swinging, tilting and turning the device shift time.</td></tr>
+  <tr><td>Direction of acceleration</td><td>The push when you start moving shifts the whole picture into the past. Choose Forward, Sideways or Any.</td></tr>
+</table>
+<h3>Buttons</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Slow motion with camera button</td><td>When on, Camera Control and the volume-down button give slow motion, and the volume-up button records. When off, all of them record.</td></tr>
+  <tr><td>Slow-motion speed</td><td>How fast the whole picture plays while you hold the button.</td></tr>
+  <tr><td>Back time, Return curve</td><td>How long Back to now takes, and how its speed changes on the way.</td></tr>
+</table>
+<h3>Camera</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Lens</td><td>Ultra Wide, Wide or Telephoto on the back. Only the lenses your device has are listed.</td></tr>
+  <tr><td>Stabilization</td><td>Standard and Strong cancel shake using the gyroscope, and zoom in slightly to do so. iOS uses the stabilization built into the device.</td></tr>
+  <tr><td>Keep level</td><td>Keeps the horizon level while you tilt the device up to 10°.</td></tr>
+  <tr><td>Video buffer</td><td>Buffer length, frames per second and quality. The longer the buffer, the further back the picture can reach.</td></tr>
+</table>
+<h3>Display</h3>
+<p>Choose the small windows, and what an external display shows. With “Picture only on external display” on, a connected screen shows only the picture, with no buttons or settings.</p>
+<h3>Sound</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Record sound</td><td>Adds sound to recordings.</td></tr>
+  <tr><td>Shift sound with the image</td><td>Sound gets lower and slower where time falls behind, and higher and faster where it catches up.</td></tr>
+  <tr><td>Listen with earphones</td><td>While earphones are connected, you hear the same sound that goes into the recording, even when you aren’t recording.</td></tr>
+</table>
+
+<h2 id="tips">6. Tips</h2>
 <ul>
-  <li><strong>Move slowly sideways:</strong> point at a landscape and move the iPhone slowly to the side, and shapes melt and stretch.</li>
-  <li><strong>Hold still:</strong> keep the iPhone still and time shifts only where people or waves move.</li>
+  <li><strong>Move slowly sideways:</strong> point at a landscape and move the device slowly to the side, and shapes melt and stretch.</li>
+  <li><strong>Hold still:</strong> keep the device still and time shifts only where people or waves move.</li>
   <li><strong>Shoot in bright places:</strong> image motion is hard to measure in the dark.</li>
 </ul>
 <div class="note warn">
   <p><strong>Watch your surroundings.</strong> The screen shows a moment ago. When you walk, look around you and not at the screen.</p>
 </div>
 
-<h2 id="faq">5. FAQ</h2>
+<h2 id="faq">7. FAQ</h2>
+<h3>Time doesn’t shift, or shifts only a little</h3>
+<p>Check that Unit is not set to None. For small things or people far away, open the Time tab of the settings and set Detail to Fine, or lower Threshold.</p>
+<h3>I can’t find the three built-in presets</h3>
+<p>They were removed in 1.8. You can get the same results with Motion → Delay and Motion build-up at the bottom of the screen. Presets you saved yourself still work.</p>
 <h3>The volume buttons don’t change the volume while the app is open</h3>
-<p>The app uses them to record. They work normally again in other apps.</p>
+<p>The app uses them for recording and slow motion. They work normally again in other apps. To change how loud the sound is in your earphones, use the Sound tab of the settings.</p>
+<h3>Recorded sound gets low or slow</h3>
+<p>The app shifts the sound together with the image. For ordinary sound, open the Sound tab of the settings and turn off “Shift sound with the image”.</p>
+<h3>Keep level doesn’t work</h3>
+<p>Leveling pauses while “Turn the screen” is on in the settings. Use one or the other.</p>
 <h3>The app says the buffer was made smaller</h3>
-<p>To shift time, the app holds the last several seconds of video in memory. If memory runs low, it lowers the length or quality by itself and continues. Closing other apps helps.</p>
-<h3>My iPhone gets warm</h3>
-<p>The camera and image processing run continuously, so it warms up over time. Lowering “Frames per second” under “More settings” makes the app lighter.</p>
+<p>To shift time, the app holds the last several seconds of video in memory. If memory runs low, it shortens that time by itself and continues. If you are recording, it saves what you have so far and stops. Closing other apps helps.</p>
+<h3>My device gets warm</h3>
+<p>The camera and image processing run continuously, so it warms up over time. Lowering “Frames per second” in the Camera tab of the settings makes the app lighter.</p>
 <h3>I didn’t allow saving to Photos</h3>
-<p>Open the small picture at the bottom left and use Share to save the recording. To save automatically from then on, open Horizon Surfer in the Settings app and allow adding to Photos.</p>
+<p>Open the small picture next to the settings button and use Share to save the recording. It is deleted when you close the app, so save it before then. To save automatically from then on, open Horizon Surfer in the Settings app and allow adding to Photos.</p>
 <h3>I didn’t allow the microphone</h3>
 <p>You can record without sound. To add sound later, open Horizon Surfer in the Settings app and turn on Microphone.</p>
 
-<h2 id="requirements">6. Price and requirements</h2>
+<h2 id="requirements">8. Price and requirements</h2>
 <ul>
   <li>Free, with no ads and no in-app purchases.</li>
-  <li>English and Japanese, following the language of your iPhone.</li>
-  <li>iPhone, iOS 17.2 or later</li>
+  <li>English and Japanese, following the language of your device.</li>
+  <li>iPhone (iOS 17.2 or later) and iPad (iPadOS 17.2 or later). iPad is supported from version 1.8</li>
   <li><a href="https://apps.apple.com/app/id6841453094">Available on the App Store</a></li>
 </ul>
 
-<h2 id="contact">7. Contact</h2>
-<p>Please send bug reports and requests to the addresses below. It helps to include your iPhone model, iOS version and the steps to reproduce the problem.</p>
+<h2 id="contact">9. Contact</h2>
+<p>Please send bug reports and requests to the addresses below. It helps to include your iPhone or iPad model, the iOS or iPadOS version and the steps to reproduce the problem.</p>
 <ul>
   <li>GitHub: <a href="https://github.com/RyuFurusawa/horizon-surfer/issues">github.com/RyuFurusawa/horizon-surfer/issues</a></li>
   <li>Email: <a href="mailto:ryu.furusawa@gmail.com">ryu.furusawa@gmail.com</a></li>
