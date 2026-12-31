@@ -30,7 +30,6 @@
 </header>
 
 <p>
-  <strong>動いた所ほど、時の流れが遅れる。</strong><br>
   カメラからの映像を、リアルタイムに、場所ごとに時の流れをずらして見るカメラです。
 </p>
 <p>
@@ -48,12 +47,12 @@
 
 <div class="shots">
   <figure>
-    <img src="shots/picture.jpg" width="600" height="1303" loading="lazy" alt="夕方の浜の波打ちぎわが、画面を回した動きで大きく曲がっている">
-    <figcaption>画面を回して、時間の面を渦にした映像</figcaption>
-  </figure>
-  <figure>
     <img src="shots/ja/controls.jpg" width="600" height="1303" loading="lazy" alt="撮影の画面。下に 5 つの札と、録画などのボタンが並ぶ">
     <figcaption>撮影の画面。下の札で、時間のずれ方を変える</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/ja/all.jpg" width="600" height="1303" loading="lazy" alt="撮影の画面に、センサーの値・今の映像・時間マップ・立体マップ・力の内訳を重ねて出している">
+    <figcaption>センサーの値・今の映像・時間マップ・立体マップ・力の内訳を、全部重ねた画面</figcaption>
   </figure>
   <figure>
     <img src="shots/ja/3dmap.jpg" width="600" height="1303" loading="lazy" alt="立体マップの全画面。黒い背景に、波打った断面と青と黄の矢印">
@@ -68,10 +67,10 @@
     <li><a href="#modes">時間のずれ方</a></li>
     <li><a href="#windows">小窓と立体マップ</a></li>
     <li><a href="#settings">設定</a></li>
-    <li><a href="#tips">きれいに見えるコツ</a></li>
     <li><a href="#faq">よくある質問</a></li>
-    <li><a href="#requirements">料金と動作環境</a></li>
+    <li><a href="#requirements">動作環境</a></li>
     <li><a href="#contact">お問い合わせ</a></li>
+    <li><a href="#apps">関連アプリ</a></li>
   </ol>
 </nav>
 
@@ -80,23 +79,27 @@
 <h2 id="start">1. 使い方</h2>
 <ol class="steps">
   <li><p>アプリを開くと、カメラの映像が画面いっぱいに出ます。波、木、人、自分の手など、動くものに向けてください。本体を回したり動かしたりしても、時の流れがずれます。</p></li>
-  <li><p>動きが止まると、その場所は今へ戻っていきます。「<strong>今に戻す</strong>」を押すと、画面全体がなめらかに今へ戻ります。</p></li>
-  <li><p>白い <strong>REC</strong> ボタンか、<strong>音量を上げるボタン</strong>を押すと、見えている映像の録画が始まります。止めるときは、同じ場所の停止ボタンか録画時間をタップするか、音量を上げるボタンをもう一度押します。</p></li>
-  <li><p>録画は写真に保存されます。設定ボタンのとなり（カメラコントロールのない iPhone では画面の左上）に出る小さな画像から、直前の録画を見る・共有することができます。</p></li>
+  <li><p>動きが止まると、その場所は今へ戻っていきます。「<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#now"/></svg>今に戻す</strong>」を押すと、画面全体がなめらかに今へ戻ります。</p></li>
+  <li><p>白い <strong><svg class="ic" aria-hidden="true"><use href="icons.svg#rec"/></svg>REC</strong> ボタンか、<strong>音量を上げるボタン</strong>を押すと、見えている映像の録画が始まります。止めるときは、同じ場所の停止ボタンか録画時間をタップするか、音量を上げるボタンをもう一度押します。</p></li>
+  <li><p>録画は写真に保存されます。<svg class="ic" aria-hidden="true"><use href="icons.svg#settings"/></svg>設定ボタンのとなり（カメラコントロールのない iPhone では画面の左上）に出る小さな画像から、直前の録画を見る・共有することができます。</p></li>
 </ol>
+
+<div class="note warn">
+  <p><strong>まわりに気をつけてください。</strong>画面には少し前の景色が映っています。歩きながら使うときは、画面ではなく、まわりを見てください。</p>
+</div>
 
 <h2 id="buttons">2. 画面のボタン</h2>
 <p>ボタンは、iPhone では画面の下に横 1 列、iPad では右端に縦 1 列で並びます。</p>
 <table>
   <tr><th>ボタン</th><th>はたらき</th></tr>
-  <tr><td>横/縦<br>（iPad では縦横比）</td><td>iPhone では縦長と横長（16:9）、iPad では画面と同じ形と 16:9 を切り替えます。</td></tr>
-  <tr><td>前面/背面</td><td>使うカメラを切り替えます。</td></tr>
-  <tr><td>補正</td><td>手ぶれ補正と「水平を保つ」を選びます。使っているあいだは、ボタンが白くなります。</td></tr>
-  <tr><td>REC</td><td>録画を始めます。録画中は停止ボタンに変わります。</td></tr>
-  <tr><td>今に戻す</td><td>ずれた時間を、なめらかに今へ戻します。録画中も使えます。</td></tr>
-  <tr><td>設定</td><td>6 つのタブに分かれた設定を開きます。</td></tr>
-  <tr><td>スロー</td><td>押しているあいだ、全体がスローになります。離すと、早送りで今へ戻ります。カメラコントロールのある iPhone では、カメラコントロールを押します（画面の右端の SLOW が、その場所を指します）。ない iPhone では「今に戻す」の右、iPad では REC の下の「スロー」を押します。</td></tr>
-  <tr><td>右上のボタン</td><td>小窓など、画面に出すものを選びます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#portrait"/></svg>横/縦<br>（iPad では縦横比）</td><td>iPhone では縦長と横長（16:9）、iPad では画面と同じ形と 16:9 を切り替えます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#flip"/></svg>前面/背面</td><td>使うカメラを切り替えます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#level"/></svg>補正</td><td>手ぶれ補正と「水平を保つ」を選びます。使っているあいだは、ボタンが白くなります。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#rec"/></svg>REC</td><td>録画を始めます。録画中は停止ボタンに変わります。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#now"/></svg>今に戻す</td><td>ずれた時間を、なめらかに今へ戻します。録画中も使えます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#settings"/></svg>設定</td><td>6 つのタブに分かれた設定を開きます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#slow"/></svg>スロー</td><td>押しているあいだ、全体がスローになります。離すと、早送りで今へ戻ります。カメラコントロールのある iPhone では、カメラコントロールを押します（画面の右端の SLOW が、その場所を指します）。ない iPhone では「今に戻す」の右、iPad では REC の下の「スロー」を押します。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#display"/></svg>右上のボタン</td><td>小窓など、画面に出すものを選びます。</td></tr>
 </table>
 <p>何もない所をタップすると、ボタンが消えて映像だけになります。もう一度タップすると戻ります。</p>
 
@@ -112,10 +115,10 @@
 </div>
 
 <h2 id="modes">3. 時間のずれ方</h2>
-<p>画面の下の 5 つの札から変えられます。札を押すとスライダーや選択肢が開き、触らないでいると自動で閉じます。スライダーの下に、いまの位置で何が起きるかが出ます。</p>
+<p><svg class="ic" aria-hidden="true"><use href="icons.svg#image-motion"/></svg>画面の下の 5 つの札から変えられます。札を押すとスライダーや選択肢が開き、触らないでいると自動で閉じます。スライダーの下に、いまの位置で何が起きるかが出ます。</p>
 <table>
   <tr><th>札</th><th>内容</th></tr>
-  <tr><td>適用単位</td><td>どの範囲ごとに時間をずらすか。<strong>サーフェス</strong>は画素ごと、<strong>縦スリット</strong>は縦の線 1 本ごと、<strong>横スリット</strong>は横の線 1 本ごとです。<strong>画面全体</strong>では、どこかが動くと、そのぶん映像全体が一緒に遅れます。<strong>なし</strong>にすると、画面の中の動きでは時間をずらしません。iPhone では、下の札が「デバイスの動き」に切り替わります。</td></tr>
+  <tr><td>適用単位</td><td>どの範囲ごとに時間をずらすか。<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#surface"/></svg>サーフェス</strong>は画素ごと、<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#vertical"/></svg>縦スリット</strong>は縦の線 1 本ごと、<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#horizontal"/></svg>横スリット</strong>は横の線 1 本ごとです。<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#whole"/></svg>画面全体</strong>では、どこかが動くと、そのぶん映像全体が一緒に遅れます。<strong><svg class="ic" aria-hidden="true"><use href="icons.svg#none"/></svg>なし</strong>にすると、画面の中の動きでは時間をずらしません。iPhone では、下の札が「デバイスの動き」に切り替わります。</td></tr>
   <tr><td>動き→遅れ</td><td>画面の中の動きで、どれだけ時間がずれるか。プラスでは動いている所が過去に、マイナスでは止まっている所が過去になります。<strong>オート</strong>では、映っている動きに合わせて強さが自動で変わり続けます。向きは自分で選びます。</td></tr>
   <tr><td>遅れの深さ</td><td>いちばん遅れた所が、何秒前を映すか。</td></tr>
   <tr><td>動きの積もり方</td><td><strong>溜まる</strong>に寄せると、動いている所ほど遅れが溜まり、止まると早送りで今へ戻ります。<strong>その場</strong>に寄せると、いまの動きだけで決まります。</td></tr>
@@ -125,12 +128,12 @@
 
 <h3>カメラの動きで、時を動かす</h3>
 <p>スマートフォンを速く振ると、まっすぐな柱がぐにゃりと曲がって写る「こんにゃく現象」。画面の線ごとに、写る時刻がわずかにずれるために起こります。Horizon Surfer は、そのずれを何秒ぶんにも広げて、表現に変えます。</p>
-<p>「デバイスの動き」の 4 つの札で、入り切りと効きを変えられます。iPhone では札の左端のボタンで切り替え、iPad では下の段に出ます。</p>
+<p><svg class="ic" aria-hidden="true"><use href="icons.svg#device-motion"/></svg>「デバイスの動き」の 4 つの札で、入り切りと効きを変えられます。iPhone では札の左端のボタンで切り替え、iPad では下の段に出ます。</p>
 <table>
   <tr><th>札</th><th>内容</th></tr>
-  <tr><td>横振り</td><td>横に振ると、縦の線ごとに時の流れがずれます。振った先の端が今、反対の端が昔になります。</td></tr>
-  <tr><td>縦振り</td><td>上下に傾けると、横の線ごとに、同じようにずれます。</td></tr>
-  <tr><td>回す</td><td>画面を回すと、時間の面がたわみます。形は次の 3 つから選びます。<strong>うねり</strong>は場所ごとに不ぞろいにたわみ、<strong>しわ</strong>はねじった紙のように斜めにしわが寄り、<strong>渦</strong>は中心が今のまま、外側ほど昔になります。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#pan"/></svg>横振り</td><td>横に振ると、縦の線ごとに時の流れがずれます。振った先の端が今、反対の端が昔になります。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#tilt"/></svg>縦振り</td><td>上下に傾けると、横の線ごとに、同じようにずれます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#turn"/></svg>回す</td><td>画面を回すと、時間の面がたわみます。形は次の 3 つから選びます。<strong>うねり</strong>は場所ごとに不ぞろいにたわみ、<strong>しわ</strong>はねじった紙のように斜めにしわが寄り、<strong>渦</strong>は中心が今のまま、外側ほど昔になります。</td></tr>
   <tr><td>加速</td><td>加速すると、映像全体が遅れます。前へ・左右・どの向きも、から選びます。</td></tr>
 </table>
 <p>横振り・縦振り・回すの札は、押すと入り、効きのスライダーが開きます。開いているときにもう一度押すと切れます。</p>
@@ -151,40 +154,40 @@
 </div>
 
 <h2 id="windows">4. 小窓と立体マップ</h2>
-<p>右上のボタンで、次のものを出したり消したりできます。小窓をタップすると、消すボタンと大きさを変えるボタンが出ます。</p>
+<p><svg class="ic" aria-hidden="true"><use href="icons.svg#display"/></svg>右上のボタンで、次のものを出したり消したりできます。小窓をタップすると、消すボタンと大きさを変えるボタンが出ます。</p>
 <table>
   <tr><th>表示</th><th>内容</th></tr>
-  <tr><td>今の映像</td><td>時間をずらす前の、カメラの映像です。</td></tr>
-  <tr><td>時間マップ</td><td>どこがどれだけずれているかを、白黒の絵で見せます。</td></tr>
-  <tr><td>立体マップ</td><td>ためた映像を「横・縦・時間」の箱として見せます。箱の中の面が、いま映している断面です。指で回せて、全画面にもできます。矢印は、場所ごとに時間が進む向きを示します（昔へは青、今へは黄）。断面に張った糸は、ゆがみの形と、時間のずれをつくっている力を色で示します。</td></tr>
-  <tr><td>センサーの値</td><td>本体の回転と加速度、遅れの大きさです。</td></tr>
-  <tr><td>力の内訳</td><td>時間のずれを動かしている力を、種類ごとに棒で見せます。</td></tr>
-  <tr><td>主な調整</td><td>画面の下の札です。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#camera"/></svg>今の映像</td><td>時間をずらす前の、カメラの映像です。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#timemap"/></svg>時間マップ</td><td>どこがどれだけずれているかを、白黒の絵で見せます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#cube"/></svg>立体マップ</td><td>ためた映像を「横・縦・時間」の箱として見せます。箱の中の面が、いま映している断面です。指で回せて、全画面にもできます。矢印は、場所ごとに時間が進む向きを示します（昔へは青、今へは黄）。断面に張った糸は、ゆがみの形と、時間のずれをつくっている力を色で示します。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#sensors"/></svg>センサーの値</td><td>本体の回転と加速度、遅れの大きさです。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#forces"/></svg>力の内訳</td><td>時間のずれを動かしている力を、種類ごとに棒で見せます。</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="icons.svg#settings"/></svg>主な調整</td><td>画面の下の札です。</td></tr>
 </table>
 
 <h2 id="settings">5. 設定</h2>
-<p>項目の名前の横の <strong>i</strong> を押すと、アプリの中でも説明が開きます。ここでは、よく使うものだけを挙げます。</p>
-<h3>ずれ方</h3>
+<p>項目の名前の横の <svg class="ic" role="img" aria-label="i"><use href="icons.svg#info"/></svg> を押すと、アプリの中でも説明が開きます。ここでは、よく使うものだけを挙げます。</p>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#image-motion"/></svg>ずれ方</h3>
 <table>
   <tr><th>設定</th><th>内容</th></tr>
   <tr><td>最低速度</td><td>時間がずれていくあいだ、映像がいちばん遅くて何倍速で流れるか。いちばん下げても 0.2 倍速で、止まることはありません。</td></tr>
   <tr><td>細かさ・拾いはじめ</td><td>画面の中の動きを、どれだけ小さい物まで、どれだけ遅い動きまで拾うか。</td></tr>
   <tr><td>戻り</td><td>動きが収まった所が、今へ追いつくまでのおよその時間。</td></tr>
 </table>
-<h3>振り・加速</h3>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#device-motion"/></svg>振り・加速</h3>
 <table>
   <tr><th>設定</th><th>内容</th></tr>
   <tr><td>振りの効き・回転の効き</td><td>本体を振る動きと、画面を回す動きが、時間のずれにどれだけ効くか。横振りと縦振りは、同じ効きを使います。</td></tr>
   <tr><td>加速の向き</td><td>どの向きに加速したとき、映像全体を遅らせるか。選ぶと、「加速の効き」と「戻る時間」も変えられます。</td></tr>
 </table>
-<h3>ボタン</h3>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#buttons"/></svg>ボタン</h3>
 <table>
   <tr><th>設定</th><th>内容</th></tr>
   <tr><td>カメラボタンでスロー</td><td>iPad と、カメラコントロールのない iPhone では「スローのボタンを出す」という名前です。オンでは、カメラコントロールと音量を下げるボタンがスロー、音量を上げるボタンが録画になります。オフでは、どのボタンも録画になり、画面のスローのボタンは消えます。</td></tr>
   <tr><td>スローの速さ</td><td>スローのボタンを押しているあいだ、映像全体が何倍速で流れるか。</td></tr>
   <tr><td>戻す時間・戻り方</td><td>「今に戻す」を押してから今へ追いつくまでの時間と、速さの変わり方。</td></tr>
 </table>
-<h3>カメラ</h3>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#camera"/></svg>カメラ</h3>
 <table>
   <tr><th>設定</th><th>内容</th></tr>
   <tr><td>カメラ</td><td>背面と前面を選びます。USB-C のある iPad では、つないだウェブカムも選べます。ウェブカムでは、手ぶれ補正と水平を保つ機能は使えません。</td></tr>
@@ -193,9 +196,9 @@
   <tr><td>水平を保つ</td><td>本体を傾けて持っても、10° までは地平線を水平に保ちます。</td></tr>
   <tr><td>ためる映像</td><td>ためる長さ・1 秒のコマ数・画質。長くためるほど、遠い過去まで映せます。</td></tr>
 </table>
-<h3>表示</h3>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#display"/></svg>表示</h3>
 <p>小窓などの表示と、外部ディスプレイの映し方を選びます。「外部ディスプレイには映像だけ」をオンにすると、つないだ画面にボタンや設定を出さず、映像だけを映します。</p>
-<h3>音</h3>
+<h3><svg class="ic" aria-hidden="true"><use href="icons.svg#sound"/></svg>音</h3>
 <table>
   <tr><th>設定</th><th>内容</th></tr>
   <tr><td>音も録る</td><td>録画に音を付けます。</td></tr>
@@ -203,21 +206,9 @@
   <tr><td>イヤホンで聞く</td><td>イヤホンをつないでいるあいだ、録画に入るのと同じ音が聞こえます。録画していなくても聞こえます。</td></tr>
 </table>
 
-<h2 id="tips">6. きれいに見えるコツ</h2>
-<ul>
-  <li><strong>ゆっくり横へ動かす：</strong>風景に向けて本体をゆっくり横へ動かすと、形が大きく溶けたり伸びたりします。</li>
-  <li><strong>本体を止める：</strong>動かさずに構えると、動いている人や波の所だけ時間がずれます。</li>
-  <li><strong>明るいところで：</strong>暗いと、映像の動きを測りにくくなります。</li>
-</ul>
-<div class="note warn">
-  <p><strong>まわりに気をつけてください。</strong>画面には少し前の景色が映っています。歩きながら使うときは、画面ではなく、まわりを見てください。</p>
-</div>
-
-<h2 id="faq">7. よくある質問</h2>
+<h2 id="faq">6. よくある質問</h2>
 <h3>時間がずれない・ずれ方が弱い</h3>
 <p>「適用単位」が「なし」になっていないか確かめてください。小さな物や遠くの人を撮るときは、設定の「ずれ方」のタブで「細かさ」を「細かい」にするか、「拾いはじめ」を下げてください。</p>
-<h3>前にあった 3 つのプリセットが見当たらない</h3>
-<p>アプリが用意していたプリセットは、1.8 で無くしました。同じことは、画面の下の「動き→遅れ」と「動きの積もり方」でできます。自分で保存したプリセットは、そのまま使えます。</p>
 <h3>アプリを開いている間、音量ボタンで音量が変わらない</h3>
 <p>このアプリは、音量ボタンを録画とスローのボタンとして使うためです。ほかのアプリでは、ふつうの音量ボタンに戻ります。イヤホンで聞く音の大きさは、設定の「音」のタブで変えられます。</p>
 <h3>録画の音が低くなったり、ゆっくりになったりする</h3>
@@ -233,15 +224,13 @@
 <h3>マイクの使用を許可しなかった</h3>
 <p>音なしで録画できます。あとから音を入れたいときは、本体の設定アプリで Horizon Surfer を開き、「マイク」をオンにしてください。</p>
 
-<h2 id="requirements">8. 料金と動作環境</h2>
+<h2 id="requirements">7. 動作環境</h2>
 <ul>
-  <li>無料です。広告も App 内課金もありません。</li>
-  <li>画面の言葉は日本語と英語です。本体の言語に合わせて切り替わります。</li>
   <li>iPhone（iOS 17.2 以降）と iPad（iPadOS 17.2 以降）。iPad にはバージョン 1.8 から対応しています</li>
-  <li><a href="https://apps.apple.com/app/id6841453094">App Store で入手できます</a></li>
+  <li>画面の言葉は日本語と英語です。本体の言語に合わせて切り替わります。</li>
 </ul>
 
-<h2 id="contact">9. お問い合わせ</h2>
+<h2 id="contact">8. お問い合わせ</h2>
 <p>不具合のご報告・ご要望は、下記までお願いします。iPhone・iPad の機種と iOS・iPadOS のバージョン、再現の手順を添えていただけると助かります。</p>
 <ul>
   <li>GitHub：<a href="https://github.com/RyuFurusawa/horizon-surfer/issues">github.com/RyuFurusawa/horizon-surfer/issues</a></li>
@@ -249,6 +238,13 @@
 </ul>
 <p>データの扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 <p>撮った動画の速さをそろえるカメラは、<a href="https://ryufurusawa.github.io/phantom-surfer/">Phantom Surfer</a> という別のアプリになりました。</p>
+
+<h2 id="apps">9. 関連アプリ</h2>
+<ul class="apps">
+  <li><a href="https://apps.apple.com/jp/app/time-flow-sketch/id6809194951"><img src="apps/sketch.jpg" alt="" width="60" height="60" loading="lazy"><span><strong>Time Flow Sketch</strong><br>映像の中の時間の流れを、絵を描く感覚で操作するスケッチアプリ。</span></a></li>
+  <li><a href="https://apps.apple.com/jp/app/time-flow-tilt/id6847622089"><img src="apps/tilt.jpg" alt="" width="60" height="60" loading="lazy"><span><strong>Time Flow Tilt</strong><br>傾けると、時間がずれるカメラ。</span></a></li>
+  <li><a href="https://apps.apple.com/jp/app/surface-surfer/id6818780527"><img src="apps/surface.jpg" alt="" width="60" height="60" loading="lazy"><span><strong>Surface Surfer</strong><br>前面と背面のカメラで、両面を同時にスキャンするカメラ。</span></a></li>
+</ul>
 
 <footer>
   <p><a href="index.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="en/index.html" lang="en">English</a></p>
