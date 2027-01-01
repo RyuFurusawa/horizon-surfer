@@ -74,14 +74,14 @@
   </ol>
 </nav>
 
-<p>This page describes version 1.9.</p>
+<p>This page describes version 1.9.2.</p>
 
 <h2 id="start">1. How to use it</h2>
 <ol class="steps">
   <li><p>Open the app and the camera image fills the screen. Point it at something that moves: waves, trees, people, your own hand. Turning or moving the device also starts to shift the flow of time.</p></li>
   <li><p>When the motion stops, that area returns to the present. Tap <strong><svg class="ic" aria-hidden="true"><use href="../icons.svg#now"/></svg>Back to now</strong> to force the whole image smoothly back to the present. Press the <strong><svg class="ic" aria-hidden="true"><use href="../icons.svg#slow"/></svg>Slow</strong> button to force the flow of time to slow down.</p></li>
-  <li><p>Tap the <strong><svg class="ic" aria-hidden="true"><use href="../icons.svg#rec"/></svg>REC</strong> button, or press the <strong>volume-up button</strong>, to record what you see. To stop, tap the stop button in the same place or the recording time, or press the volume-up button again.</p></li>
-  <li><p>Recordings are saved to the Photos app. Tap the small picture next to the <svg class="ic" aria-hidden="true"><use href="../icons.svg#settings"/></svg>settings button to watch or share the last one.</p></li>
+  <li><p>Tap the <strong><svg class="ic" aria-hidden="true"><use href="../icons.svg#rec"/></svg>REC</strong> button to record what you see. To stop, tap the stop button in the same place, or the recording time.</p></li>
+  <li><p>Recordings are saved to the Photos app. Tap the small picture at the top left on iPhone, or next to the <svg class="ic" aria-hidden="true"><use href="../icons.svg#settings"/></svg>settings button on iPad, to watch or share the last one.</p></li>
 </ol>
 
 <h2 id="buttons">2. Buttons on the screen</h2>
@@ -94,7 +94,7 @@
   <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#rec"/></svg>REC</td><td>Starts recording. It becomes a stop button while recording.</td></tr>
   <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#now"/></svg>Back to now</td><td>Smoothly brings the shifted time back to the present. It works while recording, too.</td></tr>
   <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#settings"/></svg>Settings</td><td>Opens the settings, organized into six tabs.</td></tr>
-  <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#slow"/></svg>Slow</td><td>While you hold it, everything goes into slow motion. Let go and it fast-forwards back to now. On iPad, hold the Slow button below REC. On iPhone models with Camera Control, hold Camera Control (SLOW on the right edge of the screen points to it). On iPhone models without it, hold SLOW on the right edge.</td></tr>
+  <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#slow"/></svg>Slow</td><td>While you hold it, everything goes into slow motion. Let go and it fast-forwards back to now. On iPhone it is to the right of Back to now, and on iPad it is below REC. On iPhone models with Camera Control, you can also set Camera Control to Slow or Back to now in the Buttons tab of the settings.</td></tr>
   <tr><td><svg class="ic" aria-hidden="true"><use href="../icons.svg#display"/></svg>Display button</td><td>Chooses the information shown on the screen: sensor values, forces, live camera, time map, 3D map and more.</td></tr>
 </table>
 <p>Tap an empty spot and the buttons go away, leaving only the picture. Tap again to bring them back.</p>
@@ -179,8 +179,9 @@
 <h3><svg class="ic" aria-hidden="true"><use href="../icons.svg#buttons"/></svg>Buttons</h3>
 <table>
   <tr><th>Setting</th><th>What it does</th></tr>
-  <tr><td>Slow motion with camera button<br>(Show the Slow button on iPad)</td><td>When on, Camera Control and the volume-down button give slow motion, and the volume-up button records. When off, all of them record, and the Slow button on the screen goes away.</td></tr>
-  <tr><td>Slow-motion speed</td><td>How fast the whole picture plays while you hold the Slow button.</td></tr>
+  <tr><td>Camera Control</td><td>Shown only on iPhone models with Camera Control. Choose what it does: Off, Slow or Back to now. While it is in use, SLOW or NOW on the right edge of the screen points to it. The volume buttons do not change the volume, and volume-down does the same thing as Camera Control.</td></tr>
+  <tr><td>Show the Slow button</td><td>Turn it off, and the Slow button on the screen goes away.</td></tr>
+  <tr><td>Slow-motion speed</td><td>How fast the whole picture plays during slow motion.</td></tr>
   <tr><td>Back time, Return curve</td><td>How long Back to now takes, and how its speed changes on the way.</td></tr>
 </table>
 <h3><svg class="ic" aria-hidden="true"><use href="../icons.svg#camera"/></svg>Camera</h3>
@@ -205,8 +206,8 @@
 <h2 id="faq">6. FAQ</h2>
 <h3>Time doesn’t shift, or shifts only a little</h3>
 <p>Check that Unit is not set to None. For small things or people far away, open the Shift tab of the settings and set Detail to Fine, or lower Threshold.</p>
-<h3>The volume buttons don’t change the volume while the app is open</h3>
-<p>The app uses them for recording and slow motion. They work normally again in other apps. To change how loud the sound is in your earphones, use the Sound tab of the settings.</p>
+<h3>The volume buttons don’t change the volume</h3>
+<p>They don’t while Camera Control is set to Slow or Back to now in the Buttons tab of the settings. Set it to Off, and they change the volume again. To change how loud the sound is in your earphones, use the Sound tab of the settings.</p>
 <h3>Recorded sound gets low or slow</h3>
 <p>The app shifts the sound together with the image. For ordinary sound, open the Sound tab of the settings and turn off “Shift sound with the image”.</p>
 <h3>Keep level doesn’t work</h3>
@@ -216,7 +217,7 @@
 <h3>My device gets warm</h3>
 <p>The camera and image processing run continuously, so it warms up over time. Lowering “Frames per second” in the Camera tab of the settings makes the app lighter.</p>
 <h3>I didn’t allow saving to Photos</h3>
-<p>Open the small picture next to the settings button and use Share to save the recording. It is deleted when you close the app, so save it before then. To save automatically from then on, open Horizon Surfer in the Settings app and allow adding to Photos.</p>
+<p>Open the small picture at the top left (next to the settings button on iPad) and use Share to save the recording. It is deleted when you close the app, so save it before then. To save automatically from then on, open Horizon Surfer in the Settings app and allow adding to Photos.</p>
 <h3>I didn’t allow the microphone</h3>
 <p>You can record without sound. To add sound later, open Horizon Surfer in the Settings app and turn on Microphone.</p>
 
